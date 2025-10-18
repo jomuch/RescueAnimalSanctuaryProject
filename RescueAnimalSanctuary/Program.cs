@@ -1,5 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using RescueAnimalSanctuary.Data;
+using RescueAnimalSanctuary.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -9,6 +10,8 @@ options.UseSqlServer(connectionString));
 
 builder.Services.AddControllersWithViews();
 
+builder.Services.AddScoped<IAnimalService, AnimalService>();
+
 var app = builder.Build();
 
 if (!app.Environment.IsDevelopment())
@@ -16,12 +19,11 @@ if (!app.Environment.IsDevelopment())
 app.UseExceptionHandler("/Home/Error");
 app.UseHsts();
 }
-
 app.UseHttpsRedirection();
 app.UseStaticFiles();
 app.UseRouting();
 app.UseAuthorization();
 app.MapControllerRoute(
 name: "default",
-pattern: "{controller=Animals}/{action=Index}/{id?}"); // Changed default controller
+pattern: "{controller=Animals}/{action=Index}/{id?}");
 app.Run();

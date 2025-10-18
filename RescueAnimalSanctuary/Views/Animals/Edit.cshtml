@@ -1,0 +1,23 @@
+﻿@model RescueAnimalSanctuary.ViewModels.AnimalViewModel
+@{ ViewData["Title"] = "Edit Animal"; }
+
+<h1>Edit</h1>
+<hr />
+<div class="row">
+<div class="col-md-6">
+<form asp-action="Edit">
+<input type="hidden" asp-for="Id" />
+<div class="form-group"><label asp-for="Name"></label><input asp-for="Name" class="form-control" /></div>
+<div class="form-group"><label asp-for="Species"></label><input asp-for="Species" class="form-control" /></div>
+<div class="form-group"><label asp-for="Breed"></label><input asp-for="Breed" class="form-control" /></div>
+<div class="form-group"><label asp-for="Age"></label><input asp-for="Age" class="form-control" /></div>
+<div class="form-group"><label asp-for="Weight"></label><input asp-for="Weight" class="form-control" /></div>
+<div class="form-group"><label asp-for="DietId"></label><select asp-for="DietId" class="form-control" asp-items="Model.Diets"></select></div>
+<div class="form-group"><label asp-for="Description"></label><input asp-for="Description" class="form-control" /></div>
+<div class="form-group"><label asp-for="ImageUrl"></label><input asp-for="ImageUrl" class="form-control" /></div>
+<div class="form-group mt-3"><input type="submit" value="Save" class="btn btn-primary" /></div>
+</form>
+</div>
+</div>
+<div><a asp-action="Index">Back to List</a></div>
+@section Scripts { @{await Html.RenderPartialAsync("_ValidationScriptsPartial");} }

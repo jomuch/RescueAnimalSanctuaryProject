@@ -1,0 +1,19 @@
+﻿@model RescueAnimalSanctuary.Models.Animal
+@{ ViewData["Title"] = "Details"; }
+
+<h1>Details for @Model.Name</h1>
+<hr />
+<div>
+<dl class="row">
+<dt class="col-sm-3">Species</dt><dd class="col-sm-9">@Model.Species</dd>
+<dt class="col-sm-3">Breed</dt><dd class="col-sm-9">@Model.Breed</dd>
+<dt class="col-sm-3">Age</dt><dd class="col-sm-9">@Model.Age</dd>
+<dt class="col-sm-3">Weight</dt><dd class="col-sm-9">@Model.Weight lbs</dd>
+<dt class="col-sm-3">Diet</dt><dd class="col-sm-9">@Model.Diet.Name</dd>
+<dt class="col-sm-3">Description</dt><dd class="col-sm-9">@Model.Description</dd>
+</dl>
+</div>
+<div class="mt-3">
+<a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-primary">Edit</a> |
+<a asp-action="Index">Back to List</a>
+</div>

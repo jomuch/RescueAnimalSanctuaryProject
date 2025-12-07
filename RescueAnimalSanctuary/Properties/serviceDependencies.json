@@ -9,14 +9,13 @@
       "connectionId": "ConnectionStrings:DefaultConnection2",
       "dynamicId": null
     },
-    "mssql4": {
-      "type": "mssql",
-      "connectionId": "ConnectionStrings:DatabaseConnection1",
-      "dynamicId": null
-    },
     "mssql2": {
       "type": "mssql",
       "connectionId": "ConnectionStrings:DatabaseConnection"
+    },
+    "mssql4": {
+      "type": "mssql",
+      "connectionId": "ConnectionStrings:DatabaseConnection1"
     }
   }
 }

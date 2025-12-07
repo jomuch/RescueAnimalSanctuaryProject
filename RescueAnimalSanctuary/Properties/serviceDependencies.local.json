@@ -6,12 +6,6 @@
       "connectionId": "ConnectionStrings:DefaultConnection2",
       "dynamicId": null
     },
-    "mssql4": {
-      "secretStore": "LocalSecretsFile",
-      "type": "mssql.local",
-      "connectionId": "ConnectionStrings:DatabaseConnection1",
-      "dynamicId": null
-    },
     "mssql2": {
       "serviceConnectorResourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('serviceConnectorResourceGroupName')]/providers/Microsoft.ServiceLinker/locations/eastus/connectors/ConnectionStringsDatabaseConnection_78ACEE1F28",
       "secretStore": "LocalSecretsFile",
